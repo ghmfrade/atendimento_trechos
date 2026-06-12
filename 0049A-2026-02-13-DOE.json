@@ -1,0 +1,458 @@
+{
+  "Ida": {
+    "Partidas": [
+      {
+        "Cidade": "Osasco",
+        "Parada": "Term Rod Osasco",
+        "Latitude": "-23.526882",
+        "Longitude": "-46.776380",
+        "Horarios": [
+          "",
+          "",
+          "",
+          "15:40",
+          "15:40",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "São Paulo",
+        "Parada": "Term Rod Tiete",
+        "Latitude": "-23.516259",
+        "Longitude": "-46.624084",
+        "Horarios": [
+          "09:00",
+          "10:00",
+          "11:00",
+          "17:00",
+          "17:30",
+          "16:00",
+          "17:00",
+          "17:30",
+          "18:30",
+          "19:30",
+          "20:00",
+          "21:30",
+          "22:00"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Limeira",
+        "Parada": "Term Rod Limeira",
+        "Latitude": "-22.565286",
+        "Longitude": "-47.398068",
+        "Horarios": [
+          "11:00",
+          "12:00",
+          "13:00",
+          "19:00",
+          "19:30",
+          "18:00",
+          "19:00",
+          "19:30",
+          "20:30",
+          "21:30",
+          "22:00",
+          "23:30",
+          "24:00"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Cordeirópolis",
+        "Parada": "Term Rod Cordeiropol",
+        "Latitude": "-22.483057",
+        "Longitude": "-47.460600",
+        "Horarios": [
+          "11:20",
+          "12:20",
+          "13:20",
+          "19:20",
+          "19:50",
+          "18:20",
+          "19:20",
+          "19:50",
+          "20:50",
+          "21:50",
+          "22:20",
+          "23:50",
+          "24:20"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Santa Gertrudes",
+        "Parada": "Term Rod St Gertrude",
+        "Latitude": "-22.459328",
+        "Longitude": "-47.530465",
+        "Horarios": [
+          "11:35",
+          "12:35",
+          "13:35",
+          "19:35",
+          "20:05",
+          "18:35",
+          "19:35",
+          "20:05",
+          "21:05",
+          "22:05",
+          "22:35",
+          "24:05",
+          "24:35"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Rio Claro",
+        "Parada": "Term Rod Rio Claro",
+        "Latitude": "-22.417076",
+        "Longitude": "-47.575844",
+        "Horarios": [
+          "12:00",
+          "13:00",
+          "14:00",
+          "20:00",
+          "20:30",
+          "19:00",
+          "20:00",
+          "20:30",
+          "21:30",
+          "22:30",
+          "23:00",
+          "24:15",
+          "24:40"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      }
+    ],
+    "Frequencias": [
+      "TD",
+      "TD",
+      "TD",
+      "12 | E-16",
+      "11 | 16",
+      "TD",
+      "11 | 16",
+      "12 | E-16",
+      "TD",
+      "TD",
+      "04 | E16",
+      "12 | E-16",
+      "04 | E16"
+    ],
+    "TiposOnibus": [
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO",
+      "CO"
+    ],
+    "Distancias": [
+      "19,00",
+      "191,80",
+      "172,80",
+      "209,00",
+      "190,00",
+      "17,20",
+      "215,50",
+      "198,50",
+      "25,70",
+      "08,50",
+      "223,30",
+      "206,30",
+      "33,50",
+      "16,30",
+      "07,80"
+    ],
+    "Tarifas": [
+      "",
+      "172,80",
+      "153,80",
+      "190,10",
+      "171,10",
+      "17,20",
+      "198,50",
+      "179,80",
+      "25,70",
+      "08,50",
+      "206,30",
+      "187,40",
+      "33,50",
+      "16,30",
+      "07,80"
+    ],
+    "QtdSecoes": 6,
+    "QtdParadasObrigatorias": 0,
+    "Itinerario": "IDA:Terminal Urbano de Osasco, Av Naçoes Unidas, Rod Castelo Branco, Marg Tietê, Rua Santa Eulalia, Av Zaki Nachi, Av Moises Roysen, Av Marg Tietê,Terminal Rodoviario do Tietê,Av.Marginal Tiete,SP 348 Rodovia dos Bandeirantes,SP 330 Rodovia Anhanguera,Av.Major Jose levy Sobrinho,Av.Mogi Mirim,R.Tiradentes,R.Barão de Cascalho,R.Carlos Gomes,R.Cunha Bastos,Terminal Rodoviario de Limeira,Rua Barão de Cascalho,R.Tiradentes,Av.São Sebastião,R.Augusto Jorge,Av.Mogi Mirim,Av.Major Jose Levy Sobrinho,SP 330 Rodovia Anhanguera,SP 310 Rodovia Washignton Luiz,Alça de acesso a Cordeiropolis,R.Guilherme Krauter,Terminal Rodoviario de Cordeiropolis,R.Guilherme Krauter,SP 310 Rodovia Washington Luiz, Avenida Albino Codo, Santa Gertrudes Terminal Rodoviário de Santa Gertrudes, Rodovia Washington Luiz ,Av.Presidente Tancredo de Almeida Neves, Terminal Rodoviario de Rio Claro.",
+    "UsaMediaPonderada": false,
+    "ValorMediaPonderada": ""
+  },
+  "Volta": {
+    "Partidas": [
+      {
+        "Cidade": "Rio Claro",
+        "Parada": "Term Rod Rio Claro",
+        "Latitude": "-22.417076",
+        "Longitude": "-47.575844",
+        "Horarios": [
+          "04:50",
+          "05:30",
+          "07:00",
+          "11:00",
+          "12:00",
+          "12:30",
+          "13:00",
+          "14:00",
+          "15:00",
+          "17:00"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Santa Gertrudes",
+        "Parada": "Term Rod St Gertrude",
+        "Latitude": "-22.459328",
+        "Longitude": "-47.530465",
+        "Horarios": ["", "", "", "", "", "", "", "14:10", "", ""],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Cordeirópolis",
+        "Parada": "Term Rod Cordeiropol",
+        "Latitude": "-22.483057",
+        "Longitude": "-47.460600",
+        "Horarios": [
+          "05:05",
+          "05:45",
+          "07:15",
+          "11:15",
+          "12:15",
+          "12:45",
+          "",
+          "14:20",
+          "",
+          ""
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Limeira",
+        "Parada": "Term Rod Limeira",
+        "Latitude": "-22.565286",
+        "Longitude": "-47.398068",
+        "Horarios": [
+          "05:45",
+          "06:15",
+          "07:45",
+          "11:45",
+          "12:45",
+          "13:15",
+          "13:45",
+          "14:45",
+          "15:45",
+          "17:45"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "São Paulo",
+        "Parada": "Term Rod Tiete",
+        "Latitude": "-23.516259",
+        "Longitude": "-46.624084",
+        "Horarios": [
+          "07:50",
+          "08:30",
+          "10:00",
+          "14:00",
+          "15:00",
+          "15:30",
+          "16:00",
+          "17:00",
+          "18:00",
+          "20:00"
+        ],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Osasco",
+        "Parada": "Term Rod Osasco",
+        "Latitude": "-23.526882",
+        "Longitude": "-46.776380",
+        "Horarios": ["", "", "", "14:50", "", "", "", "", "", ""],
+        "Secao": true,
+        "TipoSecao": "2"
+      }
+    ],
+    "Frequencias": [
+      "07 | E-1",
+      "05 | 1",
+      "07 | E-1",
+      "TD",
+      "13 | 17",
+      "14 | E-17",
+      "13 | 17",
+      "TD",
+      "TD",
+      "TD"
+    ],
+    "TiposOnibus": ["CO", "CO", "CO", "CO", "CO", "CO", "CO", "CO", "CO", "CO"],
+    "Distancias": ["", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+    "Tarifas": ["", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+    "QtdSecoes": 6,
+    "QtdParadasObrigatorias": 0,
+    "Itinerario": "VOLTA:Terminal Rodoviario de Rio Claro,Av.Presidente Tancredo de Almeida Neves,SP 310 Rodovia Washington Luiz,R.Andre Franciscatto,Estrada Municipal Francisco Zonta,R.Francisco Minatel,R.Guilherme Krauter,Terminal Rodoviario de Cordeiropolis,R. Guilherme Krauter,SP 310 Rodovia Washington Luiz,SP 330 Rodovia Anhanguera,Av,Major Jose levy Sobrinho,Av.Mogi Mirim,R.Tiradentes,R.Barão de Cascalho,R.Carlos Gomes,R.Cunha Bastos,Terminal Rodoviario de Limeira,Rua Barão de Cascalho,R.Tiradentes,Av.São Sebastião,R.Augusto Jorge,Av.Mogi Mirim,Av.Major Jose Levy Sobrinho,SP 330 Rodovia Anhanguera,SP 348 Rodovia dos Bandeirantes,Av.Marginal Tiete,Ponte das Bandeiras,Av.Santos Dumont,R.Santa Eulalia,Av.Zarki Narchi,Av.Moyses Roysen,Av.Marginal Tiete,Terminal Rodoviario do Tiete,Rodovia Castelo Branco,Av.Presidente Kenedy,Rua João Kaufaman,Av.Fuad Auada,Terminal urbano de Osasco."
+  },
+  "Info": {
+    "Autos": "49",
+    "Empresa": "235",
+    "LetraItinerario": "A",
+    "Linha": "",
+    "Via": "Via Osasco",
+    "Regional": "1",
+    "Prolongamento": true,
+    "ProlongamentoPrimeiraCidade": "0",
+    "CidadeOrigem": "São Paulo",
+    "CidadeDestino": "Rio Claro",
+    "Tipo": "0",
+    "Origem": "ARTESP",
+    "AnoOrigem": "2010",
+    "TipoTabela": "1",
+    "ExperimentalDias": "90",
+    "DataPublicacao": "2026-02-13",
+    "DataArquivo": "2026-02-13-1244",
+    "IdaEVoltaDiff": false,
+    "Conexao": false,
+    "Observacao": false,
+    "ObservacaoFinalTabela": "",
+    "ObservacaoRodapeTabela": ""
+  },
+  "Conexoes": [],
+  "Frequencias": [
+    {
+      "Nome": "TD",
+      "Dias": [1, 2, 3, 4, 5, 6, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "EF | E",
+      "Dias": [1, 2, 3, 4, 5, 6, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "SS | -17",
+      "Dias": [2, 3, 4, 5, 6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "04 | E16",
+      "Dias": [1, 6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "05 | 1",
+      "Dias": [1],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "06 | E6",
+      "Dias": [6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "07 | E-1",
+      "Dias": [2, 3, 4, 5, 6, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "08 | E12",
+      "Dias": [1, 2],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "09 | E2",
+      "Dias": [2],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "10 | E12",
+      "Dias": [1, 2],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "11 | 16",
+      "Dias": [1, 6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "12 | E-16",
+      "Dias": [2, 3, 4, 5, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "13 | 17",
+      "Dias": [1, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "14 | E-17",
+      "Dias": [2, 3, 4, 5, 6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    }
+  ]
+}

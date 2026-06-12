@@ -57,7 +57,7 @@ for entry in sorted(os.scandir(BASE_DIR), key=lambda e: e.name):
     txt_list = get_most_recent_txt(entry.path)
 
     if not txt_list:
-        rows.append([n_autos, 'SEM TXT', 'SEM TXT', 'SEM TXT'])
+        rows.append([n_autos, 'SEM TXT', 'SEM TXT', 'SEM TXT', 'SEM TXT'])
         continue
 
     data = None
@@ -77,7 +77,7 @@ for entry in sorted(os.scandir(BASE_DIR), key=lambda e: e.name):
 
     if data is None:
         erros.append(f"{n_autos}: nenhum TXT válido — último erro: {last_err}")
-        rows.append([n_autos, 'ERRO LEITURA', 'ERRO LEITURA', 'ERRO LEITURA'])
+        rows.append([n_autos, 'ERRO LEITURA', 'ERRO LEITURA', 'ERRO LEITURA', 'ERRO LEITURA'])
         continue
 
     info = data.get('Info', {})
@@ -85,7 +85,7 @@ for entry in sorted(os.scandir(BASE_DIR), key=lambda e: e.name):
     letra = str(info.get('LetraItinerario', '') or '')
     origem = str(info.get('Origem', '') or '')
     ano = str(info.get('AnoOrigem', '') or '')
-    nome = f"{autos_num}{letra}/{origem}/{ano}"
+    nome = f"{autos_num}/{origem}/{ano}"
     pub = fmt_date(info.get('DataPublicacao', ''))
     tipo_tabela = str(info.get('TipoTabela', '') or '')
     obs = str(info.get('ObservacaoRodapeTabela', '') or '')
@@ -94,20 +94,20 @@ for entry in sorted(os.scandir(BASE_DIR), key=lambda e: e.name):
 
     if is_paralisado:
         par_dt = extract_par_date(obs) or pub
-        rows.append([n_autos, nome, 'PARALISADO', f'PARALISADO EM {par_dt}'])
+        rows.append([n_autos, nome, letra, 'PARALISADO', par_dt])
     else:
-        rows.append([n_autos, nome, 'CONSTA OPERAÇÃO', f'APROVADO EM {pub}'])
+        rows.append([n_autos, nome, letra, 'CONSTA_OPERAÇÃO', pub])
 
 with open(OUTPUT_CSV, 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f, delimiter=';')
-    w.writerow(['N_AUTOS', 'NOME_AUTOS', 'STATUS_TABELA', 'DATA_APROVACAO'])
+    w.writerow(['N_AUTOS', 'NOME_AUTOS', 'ITINERARIO', 'STATUS_TABELA', 'DATA_APROVACAO'])
     w.writerows(rows)
 
 print(f"CSV gerado: {OUTPUT_CSV}")
 print(f"Total de linhas: {len(rows)}")
-print(f"  Consta operação: {sum(1 for r in rows if r[2] == 'CONSTA OPERAÇÃO')}")
-print(f"  Paralisadas:     {sum(1 for r in rows if r[2] == 'PARALISADO')}")
-print(f"  Sem TXT:         {sum(1 for r in rows if r[2] == 'SEM TXT')}")
+print(f"  Consta operação: {sum(1 for r in rows if r[3] == 'CONSTA_OPERAÇÃO')}")
+print(f"  Paralisadas:     {sum(1 for r in rows if r[3] == 'PARALISADO')}")
+print(f"  Sem TXT:         {sum(1 for r in rows if r[3] == 'SEM TXT')}")
 
 if erros:
     print(f"\nErros encontrados ({len(erros)}):")

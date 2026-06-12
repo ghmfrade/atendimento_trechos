@@ -1,0 +1,52 @@
+﻿CIDADE_INI;CIDADE_FIM;N_AUTOS;NOME_AUTOS;ITINERARIO;DESCRICAO;STATUS
+Piracicaba;Santa Maria da Serra;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Águas de São Pedro;Santa Maria da Serra;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+São Pedro;Santa Maria da Serra;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Piracicaba;São Manuel;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Águas de São Pedro;São Manuel;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+São Pedro;São Manuel;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Santa Maria da Serra;São Manuel;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Piracicaba;Barra Bonita;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Águas de São Pedro;Barra Bonita;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+São Pedro;Barra Bonita;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Santa Maria da Serra;Barra Bonita;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Piracicaba;Jaú;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Águas de São Pedro;Jaú;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+São Pedro;Jaú;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Santa Maria da Serra;Jaú;0069A;0069/ARTESP/2010;A;Piracicaba X Jaú;CONSTA_OPERACAO
+Presidente Prudente;Maracaí;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Presidente Prudente;Assis;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Maracaí;Assis;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Presidente Prudente;Echaporã;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Maracaí;Echaporã;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Presidente Prudente;Marília;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Maracaí;Marília;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Presidente Prudente;Bauru;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Maracaí;Bauru;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Assis;Bauru;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Echaporã;Bauru;4262A;4262/DER/1962;A;Presidente Prudente X Bauru;CONSTA_OPERACAO
+Osasco;Limeira;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+São Paulo;Limeira;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Osasco;Cordeirópolis;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+São Paulo;Cordeirópolis;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Limeira;Cordeirópolis;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Osasco;Santa Gertrudes;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+São Paulo;Santa Gertrudes;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Limeira;Santa Gertrudes;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Cordeirópolis;Santa Gertrudes;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Osasco;Rio Claro;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+São Paulo;Rio Claro;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Limeira;Rio Claro;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Cordeirópolis;Rio Claro;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Santa Gertrudes;Rio Claro;0049A;0049/ARTESP/2010;A;São Paulo X Rio Claro;CONSTA_OPERACAO
+Jundiaí;Franco da Rocha;0001A;0001/DER/1998;A;Jundiaí X Franco da Rocha;CONSTA_OPERACAO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Mococa;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Tapiratiba;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Tapiratiba;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Tapiratiba;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
+Mococa;Tapiratiba;0015A;0015/DER/2018;A;Mococa X Tapiratiba;PARALISADO
