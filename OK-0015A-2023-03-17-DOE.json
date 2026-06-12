@@ -1,0 +1,215 @@
+{
+  "Ida": {
+    "Partidas": [
+      {
+        "Cidade": "Mococa",
+        "Parada": "Term.Rodv.",
+        "Latitude": "-21.465027",
+        "Longitude": "-47.000069",
+        "Horarios": ["09:30"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Varginha",
+        "Latitude": "-21.450816",
+        "Longitude": "-46.907825",
+        "Horarios": ["09:50"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Igarai",
+        "Latitude": "-21.405166",
+        "Longitude": "-46.809787",
+        "Horarios": ["10:20"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Fazenda Itaiquara",
+        "Latitude": "-21.438723",
+        "Longitude": "-46.899910",
+        "Horarios": ["10:40"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Tapiratiba",
+        "Parada": "Term.Rodv.",
+        "Latitude": "-21.466947",
+        "Longitude": "-46.752477",
+        "Horarios": ["11:00"],
+        "Secao": true,
+        "TipoSecao": "2"
+      }
+    ],
+    "Frequencias": ["04 | 1"],
+    "TiposOnibus": ["CO"],
+    "Distancias": [
+      "13,00",
+      "27,00",
+      "14,00",
+      "39,00",
+      "26,00",
+      "12,00",
+      "46,00",
+      "33,00",
+      "19,00",
+      "7,00"
+    ],
+    "Tarifas": [
+      "13,00",
+      "27,00",
+      "14,00",
+      "39,00",
+      "26,00",
+      "12,00",
+      "46,00",
+      "33,00",
+      "19,00",
+      "7,00"
+    ],
+    "QtdSecoes": 5,
+    "QtdParadasObrigatorias": 0,
+    "Itinerario": "Mococa x Mococa (Varginha) x Mococa (Igarai) x Tapiratiba (Fazenda Itaiquara) x Tapiratiba.",
+    "UsaMediaPonderada": false,
+    "ValorMediaPonderada": ""
+  },
+  "Volta": {
+    "Partidas": [
+      {
+        "Cidade": "Tapiratiba",
+        "Parada": "Term.Rodv.",
+        "Latitude": "-21.466947",
+        "Longitude": "-46.752477",
+        "Horarios": ["13:10"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Fazenda Itaiquara",
+        "Latitude": "-21.438723",
+        "Longitude": "-46.899910",
+        "Horarios": ["13:20"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Igarai",
+        "Latitude": "-21.405166",
+        "Longitude": "-46.809787",
+        "Horarios": ["13:40"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Varginha",
+        "Latitude": "-21.450816",
+        "Longitude": "-46.907825",
+        "Horarios": ["14:00"],
+        "Secao": true,
+        "TipoSecao": "2"
+      },
+      {
+        "Cidade": "Mococa",
+        "Parada": "Term.Rodv.",
+        "Latitude": "-21.465027",
+        "Longitude": "-47.000069",
+        "Horarios": ["14:30"],
+        "Secao": true,
+        "TipoSecao": "2"
+      }
+    ],
+    "Frequencias": ["04 | 1"],
+    "TiposOnibus": ["CO"],
+    "Distancias": [
+      "13,00",
+      "27,00",
+      "14,00",
+      "39,00",
+      "26,00",
+      "12,00",
+      "46,00",
+      "33,00",
+      "19,00",
+      "7,00"
+    ],
+    "Tarifas": [
+      "13,00",
+      "27,00",
+      "14,00",
+      "39,00",
+      "26,00",
+      "12,00",
+      "46,00",
+      "33,00",
+      "19,00",
+      "7,00"
+    ],
+    "QtdSecoes": 5,
+    "QtdParadasObrigatorias": 0,
+    "Itinerario": "Tapiratiba x Tapiratiba (Fazenda Itaiquara) x Mococa (Igarai) x Mococa (Varginha) x Mococa."
+  },
+  "Info": {
+    "Autos": "15",
+    "Empresa": "759",
+    "LetraItinerario": "A",
+    "Linha": "",
+    "Via": "",
+    "Regional": "1",
+    "Prolongamento": false,
+    "ProlongamentoPrimeiraCidade": "1",
+    "CidadeOrigem": "Mococa",
+    "CidadeDestino": "Tapiratiba",
+    "Tipo": "0",
+    "Origem": "DER",
+    "AnoOrigem": "2018",
+    "TipoTabela": "4",
+    "ExperimentalDias": "365",
+    "DataPublicacao": "2023-03-17",
+    "DataArquivo": "2023-03-17-1014",
+    "IdaEVoltaDiff": false,
+    "Conexao": false,
+    "Observacao": false,
+    "ObservacaoFinalTabela": "",
+    "ObservacaoRodapeTabela": ""
+  },
+  "Conexoes": [],
+  "Frequencias": [
+    {
+      "Nome": "TD",
+      "Dias": [1, 2, 3, 4, 5, 6, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "EF | E",
+      "Dias": [1, 2, 3, 4, 5, 6, 7],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 1,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "SS | -17",
+      "Dias": [2, 3, 4, 5, 6],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    },
+    {
+      "Nome": "04 | 1",
+      "Dias": [1],
+      "Meses": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "TipoFeriado": 0,
+      "TodosFeriados": false
+    }
+  ]
+}

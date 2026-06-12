@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Dados de entrada grandes
+qiom trecho 2026.csv
+trechos_autos_intermunicipal.csv
+*.xlsx
+
+# Saídas geradas
+resultado_tabelas.csv
+relatorio_desatendidos.txt
+*.html
+*.pdf
